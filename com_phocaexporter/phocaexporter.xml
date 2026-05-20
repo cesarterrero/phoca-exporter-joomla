@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+    <name>Phoca Download Exporter</name>
+    <element>com_phocaexporter</element>
+    <creationDate>2025</creationDate>
+    <version>1.0.1</version>
+    <description>Exporta categorias y archivos de Phoca Download para migración a WordPress</description>
+
+    <!-- Archivos del frontend (requerido por Joomla aunque sea vacío) -->
+    <files folder="site">
+        <filename>phocaexporter.php</filename>
+    </files>
+
+    <!-- Archivos del backend -->
+    <administration>
+        <menu link="option=com_phocaexporter">Phoca Exporter</menu>
+        <files folder="admin">
+            <filename>phocaexporter.php</filename>
+            <filename>controller.php</filename>
+            <folder>models</folder>
+            <folder>views</folder>
+        </files>
+    </administration>
+</extension>
